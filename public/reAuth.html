@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESET PASSWORD</title>
+    <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="media/logo1.png">
+</head>
+<body>
+    <div class="container">
+    <p id="warningMsg" style="color: red; display: none;">PLEASE FILL IN THE DETAILS</p>
+    <img src="media/logo1.png" alt="" id="logo">
+    <h1>RESET YOUR PASSWORD</h1>
+    <input type="email" id="emailInput" placeholder="EMAIL">
+    <button id="reAuthBtn">RESET PASSWORD</button>
+    </div>
+
+    <div id="customModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">Notice</h2>
+      <span class="close" id="modalClose">&times;</span>
+    </div>
+    <div class="modal-body">
+      <p id="modalMessage"></p>
+      <div id="modalExtraContent"></div>
+    </div>
+    <div class="modal-footer">
+      <button id="modalBtn" class="modal-button">OK</button>
+    </div>
+  </div>
+</div>
+
+      <script type="module" src="script.js"></script>
+</body>
+</html>

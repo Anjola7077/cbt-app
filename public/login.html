@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - STYLE-EXPERT</title>
+    <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="media/logo1.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <img src="media/logo1.png" alt="" id="logo">
+        <h1>LOGIN</h1>
+        <p id="warningMsg" style="color: red; display: none;">Please fill in the details</p>
+        <p id="errorMsg" style="color: red;"></p>
+        <input type="text" id="emailInput" placeholder="EMAIL">
+        <input type="password" id="passwordInput" placeholder="PASSWORD">
+        <button id="loginBtn">LOGIN</button>
+        <p>Forgot your password? <a href="reAuth.html">Reset it</a></p>
+        <p>Don't have an account? <a href="index.html">Signup</a></p>
+    </div>
+
+
+    <div id="customModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">Notice</h2>
+      <span class="close" id="modalClose">&times;</span>
+    </div>
+    <div class="modal-body">
+      <p id="modalMessage"></p>
+      <div id="modalExtraContent"></div>
+    </div>
+    <div class="modal-footer">
+      <button id="modalBtn" class="modal-button">OK</button>
+    </div>
+  </div>
+</div>
+      <script type="module" src="script.js"></script>
+</body>
+</html>

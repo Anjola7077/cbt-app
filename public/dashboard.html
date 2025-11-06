@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STYLE-EXPERT</title>
+    <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/x-icon" href="media/logo1.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+         
+</head>
+<body>
+    <section>
+        <div id="profileInfo">
+       <div id="nameDisplay"></div>
+        </div>
+       <span class="header" style="display: flex; flex-direction: row;">
+       <div class="quiz-header">
+  <h1 class="title">STYLE-EXPERT {</h1>
+  <ul class="details">
+    <li>
+      <i class="fab fa-css3-alt fa-fade" style="margin-right: 10px;"></i>
+      TEST YOUR KNOWLEDGE OF BASIC CSS</li>
+    <li>
+      <i class="fa-solid fa-question fa-fade" style="margin-right: 10px;"></i>
+      20 Questions</li>
+    <li>
+      <i class="fa-solid fa-clock fa-fade" style="margin-right: 10px;"></i>
+      10 Minutes</li>
+  </ul>
+  <h1 class="title">}</h1>
+  <span style="display: flex; flex-direction: row;">
+    <button id="startTest">
+      <i class="fa-solid fa-play fa-beat" style="margin-right: 10px;"></i>
+      START TEST</button>
+        <button id="logoutBtn">
+          <i class="fa-solid fa-right-from-bracket fa-beat" style="margin-right: 10px;"></i>
+          LOGOUT</button>
+        <button id="deleteAccount">
+          <i class="fa-solid fa-trash fa-beat" style="margin-right: 10px;"></i>
+          DELETE ACCOUNT</button>
+  </span>
+</div>
+      
+        </span>
+    </section>
+
+    <div id="customModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">Notice</h2>
+      <span class="close" id="modalClose">&times;</span>
+    </div>
+    <div class="modal-body">
+      <p id="modalMessage"></p>
+      <div id="modalExtraContent"></div>
+    </div>
+    <div class="modal-footer">
+      <button id="modalBtn" class="modal-button">OK</button>
+    </div>
+  </div>
+</div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

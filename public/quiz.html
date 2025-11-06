@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz - STYLE-EXPERT</title>
+  <link rel="stylesheet" href="styles.css">
+      <link rel="icon" type="image/x-icon" href="media/logo1.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body style="display: flex; flex-direction: row;">
+  
+
+   
+    <div class="container w">
+       <div id="timer" style="margin-top: 0; font-weight: bold; font-family: 'Courier New', Courier, monospace;"></div>
+      <div id="question-container">
+        <div id="question"></div>
+        <div id="options"></div>
+      </div>
+      <div id="gotoQuestion"></div>
+      <div class="navigation-buttons">
+      <button id="prev">Previous</button>
+      <button id="next">Next</button>
+      <button id="submit">
+        <i class="fa-solid fa-spinner fa-spin-pulse fa-spin-reverse"></i>
+        Submit</button>
+    </div>
+    
+    </div>
+
+    </div>
+
+
+
+    
+
+    <div id="customModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="modalTitle">Notice</h2>
+      <span class="close" id="modalClose">&times;</span>
+    </div>
+    <div class="modal-body">
+      <p id="modalMessage"></p>
+      <div id="modalExtraContent"></div>
+    </div>
+    <div class="modal-footer">
+      <button id="modalBtn" class="modal-button">OK</button>
+    </div>
+  </div>
+</div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
